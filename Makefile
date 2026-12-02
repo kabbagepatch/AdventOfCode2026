@@ -3,7 +3,7 @@ DAY=$(shell date +%d)
 update-tasks:
 	@./update.sh ${DAY}
 
-complete-tasks:
+complete-task:
 	@./complete.sh ${DAY}
 
 create:

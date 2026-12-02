@@ -1,0 +1,1 @@
+More of a maths problem than a code problem. Part one was just adding up the distance from one waypoint to the next. And part two was even less than that. Just had to count all waypoints by type, and handle the case of switching waypoints (acounting for possible skipped waypoints)
