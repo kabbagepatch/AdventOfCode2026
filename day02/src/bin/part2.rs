@@ -23,16 +23,17 @@ fn main() {
     }
 
     let mut most_recent_position = 0;
+    // start with the 'r's since that's where the robot starts
     if counts[0] > 0 {
         distance += counts[0] * 6;
         most_recent_position = 0;
     }
-    for i in 1..6 {
-        let p = 6 - i;
-        if counts[p] > 0 {
-            distance += (counts[p] - 1) * 6;
-            distance += if most_recent_position == 0 { p as i32 } else { 6 - (most_recent_position - p as i32) };
-            most_recent_position = p as i32;
+    // go in reverse from there, from b to o
+    for i in (1..6).rev() {
+        if counts[i] > 0 {
+            distance += (counts[i] - 1) * 6;
+            distance += if most_recent_position == 0 { i as i32 } else { 6 - (most_recent_position - i as i32) };
+            most_recent_position = i as i32;
         }
     }
 

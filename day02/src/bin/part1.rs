@@ -20,10 +20,10 @@ fn main() {
     let mut current_position = get_waypoint_value('r');
     for w in lines[0].chars() {
         let next_position = get_waypoint_value(w);
-        if next_position > current_position {
-            distance += next_position - current_position;
+        if next_position == current_position {
+            distance += 6;
         } else {
-            distance += 6 - (current_position - next_position);
+            distance += (next_position - current_position + 6) % 6;
         }
         current_position = next_position;
     }
