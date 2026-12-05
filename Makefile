@@ -13,7 +13,6 @@ create:
 	@rm day${DAY}/src/main.rs
 	@touch day${DAY}/src/testinput
 	@touch day${DAY}/src/input
-	@touch day${DAY}/notes.md
 
 run-1:
 	@cd day${DAY} && cargo run --bin part1 --quiet
