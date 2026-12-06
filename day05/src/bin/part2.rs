@@ -53,9 +53,9 @@ fn main() {
 
     loop {
         let mut new_unique_values: HashSet<i32> = HashSet::new();
-        for d in unique_values.clone() {
+        for d in &unique_values {
             for i in &instructions {
-                let new_display = update_display(d, i);
+                let new_display = update_display(*d, i);
                 new_unique_values.insert(new_display);
             }
         }

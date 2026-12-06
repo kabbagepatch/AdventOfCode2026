@@ -1,6 +1,7 @@
 use std::fs::read_to_string;
 use std::collections::HashSet;
 
+#[allow(dead_code)]
 fn get_shortest_substring_len(seq: &[u8]) -> usize {
     let mut shortest_len = 1;
     let mut shortest_ind = 0;
@@ -18,6 +19,7 @@ fn get_shortest_substring_len(seq: &[u8]) -> usize {
     return shortest_len;
 }
 
+#[allow(dead_code)]
 fn get_unique_colors(seq: &[u8]) -> HashSet<u8> {
     seq.iter().filter(|c| **c != b'?').copied().collect()
 }

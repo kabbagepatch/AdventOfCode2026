@@ -78,12 +78,13 @@ fn main() {
     unique_values.insert(0);
 
     for i in 1..14 {
-        print!("{} buttons: ", i);
         let new_unique_values = get_unique_results(0, &instructions, i, &mut result_map);
-
+        let prev_size = unique_values.len();
         unique_values.extend(new_unique_values);
-
-        let total: i32 = unique_values.iter().sum();
-        println!("{}", total);
+        if prev_size == unique_values.len() {
+            let total: i32 = unique_values.iter().sum();
+            println!("{}", total);
+            break;
+        }
     }
 }

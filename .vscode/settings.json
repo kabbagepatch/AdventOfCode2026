@@ -94,6 +94,7 @@
     "day02/Cargo.toml",
     "day03/Cargo.toml",
     "day04/Cargo.toml",
-    "day05/Cargo.toml"
+    "day05/Cargo.toml",
+    "day06/Cargo.toml"
   ]
 }
