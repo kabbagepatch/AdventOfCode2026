@@ -18,10 +18,9 @@ fn main() {
             step += 1;
         }
         step -= 1;
-        let steps_needed = step;
-        // println!("Step {} at {}: ", steps_needed, seed_length);
-
-        seed_length_needed = steps_needed + seed_length - (seed_length_needed - password_length) + 2;
+        
+        seed_length_needed = step + seed_length - (seed_length_needed - password_length) + 2;
+        // println!("Steps {} to get to {}: ", step, seed_length);
         // println!("New seed length needed {}", seed_length_needed);
     }
 

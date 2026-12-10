@@ -1,4 +1,4 @@
-DAY=08
+DAY=$(shell date +%d)
 
 update-tasks:
 	@./update.sh ${DAY}
